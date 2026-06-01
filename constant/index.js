@@ -1,0 +1,1 @@
+exports.TRANSACTIONS_TYPE=['credit','debit']
